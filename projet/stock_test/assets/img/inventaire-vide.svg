@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="200" viewBox="0 0 280 200" fill="none" role="img" aria-labelledby="vide-titre vide-description">
+  <title id="vide-titre">Inventaire vide</title>
+  <desc id="vide-description">Un carton ouvert, sans fourniture à l’intérieur.</desc>
+  <ellipse cx="142" cy="169" rx="76" ry="9" fill="#a4b69b" opacity=".2"/>
+  <g stroke="#8aa185" stroke-width="1.7" stroke-linejoin="round">
+    <path d="m79 88 60-27 62 27-61 29z" fill="#a2b99a"/>
+    <path d="m79 88 60-27v42l-27 13z" fill="#8ea688"/>
+    <path d="m139 61 62 27-35 28-27-13z" fill="#a9bca0"/>
+    <path d="m79 88-22-20 61-27 21 20z" fill="#e4ecd9"/>
+    <path d="m139 61 21-18 63 27-22 18z" fill="#d6e2c9"/>
+    <path d="m79 88 61 29v56l-61-29z" fill="#cbdcbe"/>
+    <path d="m140 117 61-29v57l-61 28z" fill="#aec5a6"/>
+    <path d="m79 88 61 29-21 22-62-30z" fill="#e7eedf"/>
+    <path d="m140 117 61-29 22 20-61 30z" fill="#d7e5cb"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m84 92 51 24m10 1 52-25M64 68l51-22" stroke="#f4f7ee" stroke-width="2"/>
+    <path d="m140 128 0 40" stroke="#9fb399" stroke-width="1.3"/>
+    <path d="m155 144 17-8v12l-17 8z" fill="#e0e8d7"/>
+    <path d="m158 145 0 6m3-8v6m3-8v6m4-8v6" stroke="#8a9f83" stroke-width="1.5"/>
+    <path d="m101 145 0 7m-3-6 3-3 3 6m5-1v7m-3-6 3-3 3 6" stroke="#8da785" stroke-width="1.6"/>
+    <path d="M126 35l-4-9m22 6 2-13m15 19 8-7" stroke="#9db290" stroke-width="2.5"/>
+    <path d="M34 119c-16-5-14-22-3-22 9 0 13 12 4 14-11 2-14-16-7-26" stroke="#b2c4a9" stroke-width="1.4" stroke-dasharray="3 5"/>
+    <path d="M232 53h6m-3-3v6M43 153h5m-2.5-2.5v5" stroke="#b8c8ae" stroke-width="1.7"/>
+    <circle cx="233" cy="136" r="2.4" fill="#b9cbb0"/>
+    <circle cx="69" cy="38" r="1.9" fill="#c5d3bf"/>
+  </g>
+</svg>

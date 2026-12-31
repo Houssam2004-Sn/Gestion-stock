@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__.'/auth.php';
+allow('GET');
+$id=ident($_GET);
+[$a,$history]=transaction(static function()use($id){return [stock_item($id),sql('SELECT s.*,u.nom_utilisateur AS auteur FROM sorties s LEFT JOIN utilisateurs u ON u.id=s.utilisateur_id WHERE s.article_id=? ORDER BY s.id DESC',[$id])->fetchAll()];});
+$title='Fiche article';$active='list';require __DIR__.'/header.php';
+echo '<a class="back-link" href="'.h(url('articles.php')).'">Retour aux articles</a>';
+$buttons=admin()?button('article_form.php?id='.$id,'Modifier','pencil'):'';if((int)$a['reste']>0)$buttons.=button('sortie.php?article_id='.$id,'Enregistrer une sortie','box-arrow-up-right','btn-main');
+intro($a['designation'],$a['numero_article'],'Fiche article',$buttons);
+?>
+<div class="form-layout section-gap"><section class="panel panel-pad"><h2 class="section-name">Informations de la fourniture</h2><?=badge((int)$a['reste'])?><dl class="kv"><div><dt>Fournisseur</dt><dd><?=h($a['fournisseur']?:'Non renseigné')?></dd></div><div><dt>Acquisition</dt><dd><?=h($a['mode_acquisition'])?></dd></div><div><dt>Entrée</dt><dd><?=h(frdate($a['date_entree']))?></dd></div></dl><p class="note wrap"><?=h($a['observation']?:'Aucune observation.')?></p></section><aside class="panel panel-pad"><h2 class="section-name">Quantités</h2><dl class="kv"><div><dt>Quantité initiale</dt><dd><?=h(fmt($a['quantite']))?></dd></div><div><dt>Total sorti</dt><dd><?=h(fmt($a['sorti']))?></dd></div><div><dt>Reste en stock</dt><dd><?=h(fmt($a['reste']))?></dd></div></dl></aside></div>
+<section class="panel table-panel"><div class="panel-head"><h2>Historique des sorties <span class="count-box"><?=count($history)?></span></h2></div><div class="table-scroll"><table class="stock-table"><thead><tr><th>Bon</th><th>Date</th><th>Bénéficiaire</th><th>Quantité</th><th>Enregistré par</th><th>Actions</th></tr></thead><tbody><?php foreach($history as $s): ?><tr><td><?=h(receipt_ref($s))?></td><td><?=h(frdate($s['date_sortie']))?></td><td><?=h($s['beneficiaire'])?></td><td><?=h(fmt($s['quantite']))?></td><td><?=h($s['auteur']??'Non renseigné')?></td><td><div class="list-actions"><?=button('bon_sortie.php?id='.(int)$s['id'],'Réimprimer le bon','printer','btn-white btn-slim')?><?php if(admin()): ?><a class="icon-btn" href="<?=h(url('sortie.php?id='.(int)$s['id']))?>" title="Modifier la sortie" aria-label="Modifier la sortie"><i class="bi bi-pencil"></i></a><?php remove_button('sortie',(int)$s['id'],stamp($s),receipt_ref($s));endif; ?></div></td></tr><?php endforeach; ?><?php if(!$history): ?><tr><td colspan="6" class="empty-state">Aucune sortie enregistrée pour cet article.</td></tr><?php endif; ?></tbody></table></div></section>
+<?php require __DIR__.'/footer.php'; ?>

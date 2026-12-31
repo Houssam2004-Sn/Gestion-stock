@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" fill="none" role="img" aria-labelledby="entrepot-titre entrepot-description">
+  <title id="entrepot-titre">Entrepôt de fournitures</title>
+  <desc id="entrepot-description">Un entrepôt isométrique au toit vert, avec des cartons sur une palette devant la porte de livraison.</desc>
+  <defs>
+    <linearGradient id="entrepot-toit" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c1d4b7"/>
+      <stop offset="1" stop-color="#98b39a"/>
+    </linearGradient>
+    <linearGradient id="entrepot-facade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#eef0dc"/>
+      <stop offset="1" stop-color="#d7dfc8"/>
+    </linearGradient>
+    <g id="entrepot-carton" stroke="#8f7955" stroke-width="1.2" stroke-linejoin="round">
+      <path d="m0 12 27-12 27 12-27 13z" fill="#e6cea5"/>
+      <path d="m0 12 27 13v25L0 37z" fill="#d8bc8e"/>
+      <path d="m27 25 27-13v25L27 50z" fill="#bda078"/>
+      <path d="m10 7.6 7-3.1 27 12-7 3.3z" fill="#f3e4be" stroke="none"/>
+      <path d="m37 19.8 7-3.3v9l-7 3.3z" fill="#d9c5a0" stroke="none"/>
+      <g transform="matrix(1 .47 0 1 4 21)" stroke="none">
+        <rect width="12" height="9" rx=".7" fill="#f6efdb"/>
+        <path d="M2 2v5m2-5v5m2-5v5m3-5v5" stroke="#807d66" stroke-width="1"/>
+      </g>
+      <path d="m43 35 0-6m-2 3 2-3 2 1" stroke="#877755" stroke-linecap="round"/>
+    </g>
+    <g id="entrepot-palette" stroke="#8b8568" stroke-width="1" stroke-linejoin="round">
+      <path d="m0 24 55-24 58 26-55 25z" fill="#d3c8a3"/>
+      <path d="m0 24 58 27v5L0 29z" fill="#aa9b77"/>
+      <path d="m58 51 55-25v5L58 56z" fill="#bbad86"/>
+      <path d="m11 19 58 27m-46-32 58 27m-46-32 58 27m-46-32 58 27"/>
+      <path d="m3 30 10 4v5L3 35zm41 19 10 4v5l-10-4zm17 6 10-5v5l-10 5zm38-18 10-4v5l-10 4z" fill="#948768"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m72 197 230-101 134 58-230 102z" fill="#263e32" opacity=".12"/>
+    <path d="m79 187 216-95 128 56-216 96z" fill="#bdcbb6" stroke="#91a68f" stroke-width="1.2"/>
+    <path d="m79 187 128 57v5L79 192z" fill="#a4b59c" stroke="#91a68f"/>
+    <path d="m207 244 216-96v5l-216 96z" fill="#93a98f" stroke="#80997d"/>
+    <g stroke="#55765f" stroke-width="1.5">
+      <path d="m129 103 58-22 61 65v78l-119-52z" fill="url(#entrepot-facade)"/>
+      <path d="m248 146 140-62v78l-140 62z" fill="#b8cbb7"/>
+      <path d="m129 168 119 52v5l-119-52z" fill="#a9bca4"/>
+      <path d="m248 220 140-62v5l-140 62z" fill="#95ae98"/>
+    </g>
+    <g stroke="#9fb69f" stroke-width="1.1">
+      <path d="M261 142v72m14-78v72m14-78v72m14-78v72m14-78v72m14-78v72m14-78v72m14-78v72m14-78v72"/>
+    </g>
+    <g transform="matrix(1 -.443 0 1 261 153)" stroke="#64816e" stroke-width="1.35">
+      <rect width="43" height="17" rx=".9" fill="#dce6d7"/>
+      <path d="M2 2h39v12H2z" fill="#698b7c"/>
+      <path d="m5 13 9-10h8l-9 10zm21 0 9-10h4l-9 10z" fill="#8faa99" stroke="none"/>
+      <path d="M14 1v14m14-14v14" stroke="#d2e0cc" stroke-width="2.5"/>
+      <g transform="translate(59)">
+        <rect width="49" height="17" rx=".9" fill="#dce6d7"/>
+        <path d="M2 2h45v12H2z" fill="#698b7c"/>
+        <path d="m4 13 9-10h8l-9 10zm24 0 9-10h6l-9 10z" fill="#8faa99" stroke="none"/>
+        <path d="M16 1v14m16-14v14" stroke="#d2e0cc" stroke-width="2.5"/>
+      </g>
+    </g>
+    <g transform="matrix(1 .437 0 1 129 98)">
+      <path d="M13 15h66v59H13z" fill="#758a77" stroke="#617a66" stroke-width="1.5"/>
+      <path d="M17 19h58v55H17z" fill="#3d5b4a"/>
+      <path d="m17 74 16-13h42v13z" fill="#72856b"/>
+      <path d="M17 19h58v33H17z" fill="#bdcbb5"/>
+      <path d="M18 24h56m-56 6h56m-56 6h56m-56 6h56m-56 6h56" stroke="#95a990" stroke-width="1.4"/>
+      <path d="M13 14h67v5H13z" fill="#eaf0d9" stroke="#8da389" stroke-width="1.3"/>
+      <path d="M89 34h18v40H89z" fill="#90a58d" stroke="#6a836d" stroke-width="1.3"/>
+      <path d="M92 38h12v13H92z" fill="#698577"/>
+      <path d="M101 56h3" stroke="#e8eedc" stroke-width="2"/>
+      <path d="M34 3h24v4H34z" fill="#eef3de" stroke="#9fae94"/>
+    </g>
+    <g stroke="#57745c" stroke-width="1.45">
+      <path d="m121 100 144-64 67-24-146 64z" fill="#d3e1c8"/>
+      <path d="m186 76 146-64 65 69-146 65z" fill="url(#entrepot-toit)"/>
+      <path d="m186 76 65 70v5l-65-69-65 23v-5z" fill="#94b394"/>
+      <path d="m251 146 146-65v5l-146 65z" fill="#799a7f"/>
+    </g>
+    <g stroke="#77997c" stroke-width="1.1" opacity=".75">
+      <path d="m198 72 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68m-49-74 62 68"/>
+    </g>
+    <g stroke="#64856d" stroke-width="1.2">
+      <path d="m223 72 33-15 22 24-33 15z" fill="#d9e7d5"/>
+      <path d="m229 73 24-11 15 17-24 11z" fill="#90aea1"/>
+      <path d="m243 68 15 16" stroke="#dce6d6" stroke-width="2"/>
+      <path d="m279 47 33-15 22 24-33 15z" fill="#d9e7d5"/>
+      <path d="m285 48 24-11 15 17-24 11z" fill="#90aea1"/>
+      <path d="m299 43 15 16" stroke="#dce6d6" stroke-width="2"/>
+    </g>
+    <path d="m187 76 144-64" stroke="#e3ecdb" stroke-width="2.1"/>
+    <use href="#entrepot-palette" transform="translate(79 174) scale(.88)"/>
+    <use href="#entrepot-carton" transform="translate(102 151) scale(.83)"/>
+    <use href="#entrepot-carton" transform="translate(81 163) scale(.83)"/>
+    <use href="#entrepot-carton" transform="translate(125 162) scale(.83)"/>
+    <use href="#entrepot-carton" transform="translate(102 132) scale(.8)"/>
+    <use href="#entrepot-palette" transform="translate(303 170) scale(.65)"/>
+    <use href="#entrepot-carton" transform="translate(312 155) scale(.63)"/>
+    <use href="#entrepot-carton" transform="translate(344 156) scale(.61)"/>
+    <g stroke="#73806a" stroke-width="1.5">
+      <path d="m207 218 31-13 3 2-31 14zM219 224l30-13 3 2-30 14z" fill="#d4b77f"/>
+      <path d="m234 207 5-18 8 3-6 18z" fill="#c5ad78"/>
+      <path d="m240 189 2-11q2-3 4-1l5 3q2 1 0 4l-6 9" stroke="#617b65" stroke-width="3"/>
+      <circle cx="238" cy="212" r="3.6" fill="#607364"/>
+      <circle cx="247" cy="216" r="3.1" fill="#607364"/>
+    </g>
+  </g>
+</svg>
